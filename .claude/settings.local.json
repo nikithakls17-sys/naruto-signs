@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(npx vite build:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(node -e:*)",
+      "Bash(dir:*)",
+      "Bash(dir \"C:\\\\Users\\\\nikit\\\\OneDrive - University of Central Missouri\\\\Desktop\\\\naruto-signs\\\\recorded*\")",
+      "Bash(dir \"C:\\\\Users\\\\nikit\\\\Desktop\\\\recorded*\")",
+      "Bash(where:*)",
+      "WebSearch",
+      "WebFetch(domain:codepen.io)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}
