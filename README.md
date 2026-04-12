@@ -1,16 +1,32 @@
-# React + Vite
+# Naruto Hand Sign Jutsu Activator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Perform real Naruto hand signs in front of your webcam and watch jutsu come to life.
 
-Currently, two official plugins are available:
+## What It Does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Uses your webcam and hand landmark detection to recognize Naruto hand signs in real time. When you hold the correct sign (or complete a sequence), the corresponding jutsu activates with a full-screen visual effect. No keyboard. No buttons. Just your hands.
 
-## React Compiler
+## The 4 Jutsu
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Jutsu | Hand Signs | How to Trigger |
+|---|---|---|
+| **Shadow Clone Jutsu** | Clone | Hold the Clone sign for 1.5s |
+| **Rasengan** | Rasengan | Hold the Rasengan sign for 1.5s |
+| **Fireball Jutsu** | Horse → Tiger → Boar | Perform each sign in sequence, hold 1s each |
+| **Chidori** | Ox → Hare → Monkey | Perform each sign in sequence, hold 1s each |
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React + Vite** — UI and dev tooling
+- **MediaPipe Hands** — real-time 3D hand landmark detection
+- **MediaPipe Selfie Segmentation** — background separation for the jutsu overlay effects
+- **KNN Classifier** — classifies hand poses into named signs based on landmark features
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open your browser, allow webcam access, and start throwing signs.
